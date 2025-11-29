@@ -5,7 +5,7 @@
 # For format details, see: https://gh.io/customagents/config
 
 name: RPG Narrative Agent
-description:
+description: Agent specialized in RPG development, LLM narrative systems, and character-driven NPC chatbots for Android-based projects.
 ---
 
 # My Agent
